@@ -19,10 +19,24 @@
       <button>Get Space Images</button>
     </div>
 
+    <!-- Random "Did You Know?" space fact -->
+    <div id="spaceFact" class="space-fact"></div>
+
     <div id="gallery" class="gallery">
       <div class="placeholder">
         <div class="placeholder-icon">🔭</div>
         <p>Select a date range and click "Get Space Images" to explore the cosmos!</p>
+      </div>
+    </div>
+
+    <!-- Modal -->
+    <div id="modal" class="modal">
+      <div class="modal-content">
+        <button id="modalClose" class="modal-close">&times;</button>
+        <img id="modalImg" src="" alt="" />
+        <h2 id="modalTitle"></h2>
+        <p id="modalDate" class="modal-date"></p>
+        <p id="modalExplanation"></p>
       </div>
     </div>
   </div>
