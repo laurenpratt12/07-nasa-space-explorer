@@ -13,7 +13,7 @@ const filterButton = document.querySelector('.filters button');
 const gallery = document.getElementById('gallery');
 
 // Your NASA API key
-const API_KEY = 'aUvjmnOO1Kyowyb4iDtY7RkJ2h7fFvhikaedmg2B';
+const API_KEY = 'njTcPMgj8QHMLztzTDD6KdggCkhWNfPjpdDM9k6Q';
 
 // Modal elements (created in index.html)
 const modal = document.getElementById('modal');
